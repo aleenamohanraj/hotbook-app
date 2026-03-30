@@ -9,21 +9,31 @@ const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
 export const Colors = {
+  primary: '#ED3F5E', // Hotbook Pink
+  secondary: '#FB7185',
+  accent: '#ED3F5E',
+  gold: '#FBBF24',
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#000000',
+    textMuted: '#6B7280',
+    background: '#FAF7F2', // Cream Background
+    surface: '#FFFFFF',
+    border: '#E5E7EB',
+    tint: '#ED3F5E',
+    icon: '#6B7280',
+    tabIconDefault: '#9CA3AF',
+    tabIconSelected: '#ED3F5E',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#F9FAFB',
+    textMuted: '#9CA3AF',
+    background: '#0F172A',
+    surface: '#1E293B',
+    border: '#334155',
+    tint: '#818CF8',
+    icon: '#9CA3AF',
+    tabIconDefault: '#4B5563',
+    tabIconSelected: '#818CF8',
   },
 };
 
